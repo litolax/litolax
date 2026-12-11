@@ -11,7 +11,7 @@ MONO = "'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,Menlo,monospa
 SANS = "'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif"
 
 TERM_BG = "#0b0f17"
-PHRASES = ["Immortal Vault", "ZeroTilt", "alt:V tooling", "Telegram bots"]
+PHRASES = ["Immortal Vault", "Animals GO", "Loaf"]
 SLOT = 4.0  # seconds per phrase
 CYCLE = SLOT * len(PHRASES)
 FS = 20  # terminal font size
@@ -54,9 +54,9 @@ def svg(t: dict) -> str:
     tx = term_x + 26
     lines = [
         (f'<tspan fill="#7ee787">~</tspan> <tspan fill="#8b949e">$</tspan> cat stack.toml', "#e6edf3"),
-        (f'<tspan fill="#79c0ff">backend </tspan> <tspan fill="#8b949e">=</tspan> <tspan fill="#a5d6ff">"C# / .NET"</tspan>', None),
+        (f'<tspan fill="#79c0ff">backend </tspan> <tspan fill="#8b949e">=</tspan> <tspan fill="#a5d6ff">"C# · ASP.NET Core"</tspan>', None),
         (f'<tspan fill="#79c0ff">frontend</tspan> <tspan fill="#8b949e">=</tspan> <tspan fill="#a5d6ff">"TypeScript · Vue"</tspan>', None),
-        (f'<tspan fill="#79c0ff">systems </tspan> <tspan fill="#8b949e">=</tspan> <tspan fill="#a5d6ff">"Rust"</tspan>', None),
+        (f'<tspan fill="#79c0ff">mobile  </tspan> <tspan fill="#8b949e">=</tspan> <tspan fill="#a5d6ff">"Flutter · Unity"</tspan>', None),
         (f'<tspan fill="#7ee787">~</tspan> <tspan fill="#8b949e">$</tspan> now --building', "#e6edf3"),
     ]
     line_y0, lh = term_y + 70, 28
@@ -107,8 +107,8 @@ def svg(t: dict) -> str:
 <g font-family="{SANS}">
   <text class="fade" x="60" y="112" font-size="22" fill="{t['muted']}">Hi there, I'm</text>
   <text class="fade d1" x="56" y="180" font-size="64" font-weight="700" fill="url(#name)">Yuri Ratkevich</text>
-  <text class="fade d2" x="60" y="226" font-size="24" fill="{t['fg']}">Full-stack developer · C# / .NET · TypeScript · Rust</text>
-  <text class="fade d3" x="60" y="268" font-size="18" fill="{t['muted']}" font-family="{MONO}">@litolax · Poland</text>
+  <text class="fade d2" x="60" y="226" font-size="24" fill="{t['fg']}">Full-stack developer · C# / .NET · Vue · TypeScript</text>
+  <text class="fade d3" x="60" y="268" font-size="18" fill="{t['muted']}" font-family="{MONO}">@litolax</text>
 </g>
 
 <g font-family="{MONO}" font-size="{FS}">
