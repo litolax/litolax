@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Yuri Ratkevich (litolax) - full-stack developer">
+<title>Yuri Ratkevich — full-stack developer</title>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#161b22"/></linearGradient>
+  <linearGradient id="name" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a371f7"/><stop offset="1" stop-color="#2f81f7"/></linearGradient>
+  <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="60"/></filter>
+  <clipPath id="card"><rect width="1200" height="340" rx="20"/></clipPath>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#8b949e" opacity="0.18"/></pattern>
+</defs>
+<style>
+  .b1{animation:drift1 18s ease-in-out infinite alternate}
+  .b2{animation:drift2 22s ease-in-out infinite alternate}
+  @keyframes drift1{to{transform:translate(140px,40px)}}
+  @keyframes drift2{to{transform:translate(-160px,-30px)}}
+  .cur{animation:blink 1s steps(1) infinite}
+  @keyframes blink{50%{opacity:0}}
+  .fade{animation:fade .9s ease-out both}
+  .d1{animation-delay:.15s} .d2{animation-delay:.3s} .d3{animation-delay:.45s}
+  @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  @media (prefers-reduced-motion: reduce){.b1,.b2,.cur,.fade{animation:none}}
+@keyframes c0{0%{transform:translateX(0)}6.875%{transform:translateX(168.0px)}21.875%{transform:translateX(168.0px)}24.375%{transform:translateX(0)}100%{transform:translateX(0)}}
+@keyframes v0{0%{opacity:0}0.01%{opacity:1}24.938%{opacity:1}25.000%{opacity:0}100%{opacity:0}}
+.p0{animation:v0 16.0s linear 0.0s infinite both} .p0 .cov{animation:c0 16.0s linear 0.0s infinite both}
+@keyframes c1{0%{transform:translateX(0)}6.875%{transform:translateX(96.0px)}21.875%{transform:translateX(96.0px)}24.375%{transform:translateX(0)}100%{transform:translateX(0)}}
+@keyframes v1{0%{opacity:0}0.01%{opacity:1}24.938%{opacity:1}25.000%{opacity:0}100%{opacity:0}}
+.p1{animation:v1 16.0s linear 4.0s infinite both} .p1 .cov{animation:c1 16.0s linear 4.0s infinite both}
+@keyframes c2{0%{transform:translateX(0)}6.875%{transform:translateX(156.0px)}21.875%{transform:translateX(156.0px)}24.375%{transform:translateX(0)}100%{transform:translateX(0)}}
+@keyframes v2{0%{opacity:0}0.01%{opacity:1}24.938%{opacity:1}25.000%{opacity:0}100%{opacity:0}}
+.p2{animation:v2 16.0s linear 8.0s infinite both} .p2 .cov{animation:c2 16.0s linear 8.0s infinite both}
+@keyframes c3{0%{transform:translateX(0)}6.875%{transform:translateX(156.0px)}21.875%{transform:translateX(156.0px)}24.375%{transform:translateX(0)}100%{transform:translateX(0)}}
+@keyframes v3{0%{opacity:0}0.01%{opacity:1}24.938%{opacity:1}25.000%{opacity:0}100%{opacity:0}}
+.p3{animation:v3 16.0s linear 12.0s infinite both} .p3 .cov{animation:c3 16.0s linear 12.0s infinite both}
+</style>
+<g clip-path="url(#card)">
+  <rect width="1200" height="340" fill="url(#bg)"/>
+  <rect width="1200" height="340" fill="url(#dots)"/>
+  <g filter="url(#blur)" opacity="0.45">
+    <circle class="b1" cx="180" cy="60" r="150" fill="#7c3aed"/>
+    <circle class="b2" cx="1000" cy="300" r="170" fill="#0891b2"/>
+  </g>
+</g>
+<rect x="0.5" y="0.5" width="1199" height="339" rx="20" fill="none" stroke="#30363d"/>
+
+<g font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif">
+  <text class="fade" x="60" y="112" font-size="22" fill="#8b949e">Hi there, I'm</text>
+  <text class="fade d1" x="56" y="180" font-size="64" font-weight="700" fill="url(#name)">Yuri Ratkevich</text>
+  <text class="fade d2" x="60" y="226" font-size="24" fill="#e6edf3">Full-stack developer · C# / .NET · TypeScript · Rust</text>
+  <text class="fade d3" x="60" y="268" font-size="18" fill="#8b949e" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,Menlo,monospace">@litolax · Poland</text>
+</g>
+
+<g font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,Menlo,monospace" font-size="20">
+  <rect x="650" y="58" width="500" height="224" rx="12" fill="#0b0f17" stroke="#30363d"/>
+  <circle cx="672" cy="80" r="6" fill="#ff5f57"/>
+  <circle cx="692" cy="80" r="6" fill="#febc2e"/>
+  <circle cx="712" cy="80" r="6" fill="#28c840"/>
+  <text x="900.0" y="85" font-size="13" fill="#6e7681" text-anchor="middle">litolax — zsh</text>
+  <text x="676" y="128" fill="#e6edf3"><tspan fill="#7ee787">~</tspan> <tspan fill="#8b949e">$</tspan> cat stack.toml</text>
+<text x="676" y="156" fill="#e6edf3"><tspan fill="#79c0ff">backend </tspan> <tspan fill="#8b949e">=</tspan> <tspan fill="#a5d6ff">"C# / .NET"</tspan></text>
+<text x="676" y="184" fill="#e6edf3"><tspan fill="#79c0ff">frontend</tspan> <tspan fill="#8b949e">=</tspan> <tspan fill="#a5d6ff">"TypeScript · Vue"</tspan></text>
+<text x="676" y="212" fill="#e6edf3"><tspan fill="#79c0ff">systems </tspan> <tspan fill="#8b949e">=</tspan> <tspan fill="#a5d6ff">"Rust"</tspan></text>
+<text x="676" y="240" fill="#e6edf3"><tspan fill="#7ee787">~</tspan> <tspan fill="#8b949e">$</tspan> now --building</text>
+  <text x="676" y="268" fill="#d2a8ff">›</text>
+  <g class="p0"><text x="700.0" y="268" fill="#d2a8ff" textLength="168.0" lengthAdjust="spacing">Immortal Vault</text><g class="cov"><rect x="700.0" y="248" width="172.0" height="28" fill="#0b0f17"/><rect class="cur" x="701.0" y="251" width="10" height="22" fill="#d2a8ff"/></g></g>
+<g class="p1"><text x="700.0" y="268" fill="#d2a8ff" textLength="96.0" lengthAdjust="spacing">ZeroTilt</text><g class="cov"><rect x="700.0" y="248" width="100.0" height="28" fill="#0b0f17"/><rect class="cur" x="701.0" y="251" width="10" height="22" fill="#d2a8ff"/></g></g>
+<g class="p2"><text x="700.0" y="268" fill="#d2a8ff" textLength="156.0" lengthAdjust="spacing">alt:V tooling</text><g class="cov"><rect x="700.0" y="248" width="160.0" height="28" fill="#0b0f17"/><rect class="cur" x="701.0" y="251" width="10" height="22" fill="#d2a8ff"/></g></g>
+<g class="p3"><text x="700.0" y="268" fill="#d2a8ff" textLength="156.0" lengthAdjust="spacing">Telegram bots</text><g class="cov"><rect x="700.0" y="248" width="160.0" height="28" fill="#0b0f17"/><rect class="cur" x="701.0" y="251" width="10" height="22" fill="#d2a8ff"/></g></g>
+</g>
+</svg>
